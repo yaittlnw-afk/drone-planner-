@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>วางแผนและติดตามโดรนเกษตร</title>
+<meta name="claude:search" content="Thai-language planner and tracker for agricultural drone missions. A person outlines a field on a map, picks a drone profile, and gets area in rai, back-and-forth flight lines, number of flights, time, spray volume and cost, then logs each flight through seven mission statuses and compares plan with actual, including paths read from DJI flight log files (CSV, KML, SRT). Large green field map with coloured flight lines beside simple forms. Also a spray mission calculator or UAV mission planner, with formula checks and a task timer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#1d5b35">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="โดรนเกษตร">
+</head><body>
+<header><div class="top"><h1>วางแผนและติดตามโดรนเกษตร</h1><span id="sync" role="status"></span></div><nav role="tablist" id="nav" aria-label="ส่วนของแอป"></nav></header>
+<div id="install" hidden></div>
+<div id="wrap"><div id="mapbox"><div id="map" aria-label="แผนที่แปลง"></div><div id="mapnote"></div></div><main id="main"></main></div>
+<div id="testbar" hidden></div>
+<div id="toast" role="status" hidden></div>
+<script src="vendor/leaflet.js"></script>
+<script src="calc.js"></script>
+<script src="track.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script src="install.js"></script>
+</body></html>
